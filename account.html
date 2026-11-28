@@ -299,7 +299,7 @@ async function handleLogin(e){
   btn.disabled=true;btn.textContent='Проверяем...';errEl.style.display='none';
 
   try{
-    const resp=await fetch('https://beauty-bot-44ou.onrender.com/api/v1/account/web-info',{
+    const resp=await fetch('https://beauty.solvo-api.ru/api/v1/account/web-info',{
       method:'POST',
       headers:{'Content-Type':'application/json'},
       body:JSON.stringify({email,password}),

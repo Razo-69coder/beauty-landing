@@ -227,7 +227,7 @@ async function handleRegister(e){
   btn.disabled=true;btn.textContent='Создаём аккаунт...';errEl.style.display='none';
 
   try{
-    const resp=await fetch('https://beauty-bot-44ou.onrender.com/api/v1/auth/register',{
+    const resp=await fetch('https://beauty.solvo-api.ru/api/v1/auth/register',{
       method:'POST',
       headers:{'Content-Type':'application/json'},
       body:JSON.stringify({email,password,name,phone:phone||null}),

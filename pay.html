@@ -592,7 +592,7 @@ let currentTier = 'pro';
 // Сколько мест по цене первых мастеров осталось
 (async function loadEarlySeats(){
   try{
-    const r = await fetch('https://beauty-bot-44ou.onrender.com/api/v1/early/seats');
+    const r = await fetch('https://beauty.solvo-api.ru/api/v1/early/seats');
     const d = await r.json();
     const card = document.getElementById('early-card');
     if(d.left <= 0){ card.style.display = 'none'; document.getElementById('pro-card').classList.add('featured'); document.getElementById('pro-hot').style.display = ''; return; }
@@ -643,7 +643,7 @@ async function submitPayment(e){
   errEl.style.display = 'none';
 
   try{
-    const resp = await fetch('https://beauty-bot-44ou.onrender.com/api/v1/payment/create-web',{
+    const resp = await fetch('https://beauty.solvo-api.ru/api/v1/payment/create-web',{
       method:'POST',
       headers:{'Content-Type':'application/json'},
       body:JSON.stringify({email, password, plan}),

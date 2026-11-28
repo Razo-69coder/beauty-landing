@@ -708,7 +708,7 @@ footer{border-top:1px solid var(--line);padding:48px 24px;}
 // Цена первых мастеров: показываем, пока есть места
 (async function(){
   try{
-    const d = await (await fetch('https://beauty-bot-44ou.onrender.com/api/v1/early/seats')).json();
+    const d = await (await fetch('https://beauty.solvo-api.ru/api/v1/early/seats')).json();
     if(d.left > 0){
       document.getElementById('early-left').textContent = '· осталось ' + d.left + ' мест';
       document.getElementById('early-banner').hidden = false;
